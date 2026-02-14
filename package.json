@@ -26,7 +26,7 @@
     "@radix-ui/themes": "^3.2.1",
     "@react-symbols/icons": "^1.2.8",
     "@reduxjs/toolkit": "^2.3.0",
-    "gatsby": "^5.13.7",
+    "gatsby": "^5.16.1",
     "gatsby-plugin-manifest": "^5.14.0",
     "gifshot": "^0.4.5",
     "html-to-image": "^1.11.13",
